@@ -5,20 +5,22 @@ public class Rectangle {
   private double width;
   private double height;
 
-    /**
-     * Constructor.
-     * @param w width
-     * @param h height
-     */
+  /**
+   * Constructor.
+   *
+   * @param w width
+   * @param h height
+   */
   public Rectangle(double w, double h) {
     this.width = w;
     this.height = h;
   }
 
-    /**
-     * Returns the area of this rectangle.
-     * @return the area of this rectangle
-     */
+  /**
+   * Returns the area of this rectangle.
+   *
+   * @return the area of this rectangle
+   */
   public double area() {
     return width * height;
   }
@@ -34,12 +36,12 @@ public class Rectangle {
     height = height * factor;
   }
 
-    /**
-     * Returns if this is larger than other.
-     *
-     * @param other rectangle to compare with
-     * @return if this is larger than other
-     */
+  /**
+   * Returns if this is larger than other.
+   *
+   * @param other rectangle to compare with
+   * @return if this is larger than other
+   */
   public boolean isLargerThan(Rectangle other) {
     return area() > other.area();
   }
